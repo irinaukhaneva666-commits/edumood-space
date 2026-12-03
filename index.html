@@ -1,0 +1,563 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduMood Space — Эмоциональный дизайн учебных пространств</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+                <div class="logo">
+                <img src="images/logo.jpg" alt="Логотип EduMood Space" class="logo-img">
+                <span>EduMood <strong>Space</strong></span>
+            </div>
+
+            <nav class="nav">
+                <a href="#catalog">Каталог решений</a>
+                <a href="#scheme">Схема зонирования</a>
+                <a href="#psychology">Психология цвета</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text fade-in">
+                <span class="badge">Цифровая образовательная среда • УрГПУ</span>
+                <h1>Эмоциональный дизайн учебных пространств</h1>
+                <p>Интерактивный каталог мебели, акустических стеновых панелей и цветовых решений для проектирования аудиторий, снижающих стресс и повышающих концентрацию.</p>
+                <a href="#catalog" class="btn-primary">Перейти в каталог</a>
+            </div>
+            <div class="hero-preview fade-in" onclick="openModal('images/scheme.png', 'Схема эмоционального зонирования аудитории (88 м²)')">
+                <img src="images/scheme.png" alt="Схема зонирования учебного пространства">
+                <span class="zoom-hint">🔍 Нажмите, чтобы открыть схему на весь экран</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+        <div class="container">
+            <h2 class="section-title">Каталог мебели, стен и оборудования</h2>
+            <p class="section-subtitle">Выберите культурно-интерьерный стиль, чтобы подобрать решения под задачи каждой зоны</p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все решения (21)</button>
+                <button class="filter-btn" data-filter="japan">Азия: Японский стиль (4)</button>
+                <button class="filter-btn" data-filter="europe">Европа: Скандинавия (4)</button>
+                <button class="filter-btn" data-filter="east">Восток и Биофилия (5)</button>
+                <button class="filter-btn" data-filter="tech">Эко-Tech: Свет и текстиль (5)</button>
+                <button class="filter-btn" data-filter="walls">Цветовое решение стен (3)</button>
+            </div>
+
+
+            <div class="catalog-grid">
+                <!-- 1. Японский -->
+                <article class="card" data-category="japan">
+                    <div class="card-img-wrap" onclick="openModal('images/item1.jpg', 'Рабочее место Tatami-Desk (Японский минимализм)')">
+                        <img src="images/item1.jpg" alt="Японский стол">
+                        <span class="emotion-tag">Глубокий фокус</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Японский стиль</span>
+                        <h3>Столы «Tatami-Desk»</h3>
+                        <p>Натуральный светлый ясень, открытые полки без визуального шума для индивидуальной концентрации.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#D7B899"></span><span style="background:#F7F4ED"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Столы Tatami-Desk')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Японский -->
+                <article class="card" data-category="japan">
+                    <div class="card-img-wrap" onclick="openModal('images/item2.jpg', 'Деревянные акустические панели Shoji Wood')">
+                        <img src="images/item2.jpg" alt="Акустические панели">
+                        <span class="emotion-tag">Акустический уют</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Дизайн стен • Японский стиль</span>
+                        <h3>Панели «Shoji Wood»</h3>
+                        <p>Вертикальные деревянные рейки. Поглощают эхо и мягко зонируют тихую зону без глухих стен.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8C5A3C"></span><span style="background:#D4A373"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Панели Shoji Wood')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Японский -->
+                <article class="card" data-category="japan">
+                    <div class="card-img-wrap" onclick="openModal('images/item7.jpg', 'Мягкие напольные маты Zen Floor')">
+                        <img src="images/item7.jpg" alt="Напольные подушки">
+                        <span class="emotion-tag">Снятие тревожности</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Зона отдыха • Японский стиль</span>
+                        <h3>Маты «Zen Floor»</h3>
+                        <p>Модульные напольные подушки природных оттенков для неформального общения и перезагрузки.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#C86D51"></span><span style="background:#5B7A8C"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Маты Zen Floor')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Японский -->
+                <article class="card" data-category="japan">
+                    <div class="card-img-wrap" onclick="openModal('images/item7.1.jpg', 'Низкий бамбуковый столик Bamboo Low')">
+                        <img src="images/item7.1.jpg" alt="Бамбуковый столик">
+                        <span class="emotion-tag">Гармония форм</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Зона отдыха • Японский стиль</span>
+                        <h3>Столик «Bamboo Low»</h3>
+                        <p>Плавные скругленные контуры из гнутого бамбука снижают подсознательное ощущение напряжения.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#D7B899"></span><span style="background:#E3C5A8"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Столик Bamboo Low')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Европейский -->
+                <article class="card" data-category="europe">
+                    <div class="card-img-wrap" onclick="openModal('images/item3.jpg', 'Стол для командной работы Nordic Oval')">
+                        <img src="images/item3.jpg" alt="Овальный стол">
+                        <span class="emotion-tag">Открытый диалог</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Европейский стиль</span>
+                        <h3>Стол «Nordic Oval»</h3>
+                        <p>Овальная форма столешницы объединяет участников дискуссии на равных без барьеров.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#D7B899"></span><span style="background:#8DA38E"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Стол Nordic Oval')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Европейский -->
+                <article class="card" data-category="europe">
+                    <div class="card-img-wrap" onclick="openModal('images/3.2.jpg', 'Модульные столы-трансформеры Hexa-Table')">
+                        <img src="images/3.2.jpg" alt="Модульные столы сверху">
+                        <span class="emotion-tag">Командная работа</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Европейский стиль</span>
+                        <h3>Модули «Hexa-Table»</h3>
+                        <p>Трапециевидные столы легко собираются в единый круглый островок для групповых проектов.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#C99E72"></span><span style="background:#F7F4ED"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Модули Hexa-Table')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Европейский -->
+                <article class="card" data-category="europe">
+                    <div class="card-img-wrap" onclick="openModal('images/item4.jpg', 'Матовое покрытие стен Calm Sage')">
+                        <img src="images/item4.jpg" alt="Шалфейная стена">
+                        <span class="emotion-tag">Защита зрения</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Дизайн стен • Европейский стиль</span>
+                        <h3>Покрытие «Calm Sage»</h3>
+                        <p>Матовая антибликовая краска шалфейного оттенка для фронтальной зоны с ТСО и проектором.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8DA38E"></span><span style="background:#8FA8B2"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Покрытие Calm Sage')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Европейский -->
+                <article class="card" data-category="europe">
+                    <div class="card-img-wrap" onclick="openModal('images/item8.jpg', 'Эргономичное кресло ErgoFlex Nordic')">
+                        <img src="images/item8.jpg" alt="Скандинавское кресло">
+                        <span class="emotion-tag">Поддержка осанки</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Европейский стиль</span>
+                        <h3>Кресло «ErgoFlex Nordic»</h3>
+                        <p>Мягкая велюровая обивка серо-шалфейного тона и мобильная опора на роликах для длительной работы.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8FA8B2"></span><span style="background:#8DA38E"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Кресло ErgoFlex Nordic')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- 9. Восток -->
+                <article class="card" data-category="east">
+                    <div class="card-img-wrap" onclick="openModal('images/item5.jpg', 'Радиусный диван Oasis Lounge')">
+                        <img src="images/item5.jpg" alt="Зеленый диван">
+                        <span class="emotion-tag">Снятие стресса</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Восточный стиль</span>
+                        <h3>Диван «Oasis Lounge»</h3>
+                        <p>Плавная биоморфная форма и тактильный велюр хвойного оттенка для тихой зоны релаксации.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#5E7153"></span><span style="background:#D4A373"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Диван Oasis Lounge')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. Восток -->
+                <article class="card" data-category="east">
+                    <div class="card-img-wrap" onclick="openModal('images/5.jpg', 'Глубокое кресло-остров Nest Cocoon')">
+                        <img src="images/5.jpg" alt="Круглое кресло">
+                        <span class="emotion-tag">Чувство защиты</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Зона отдыха • Восточный стиль</span>
+                        <h3>Кресло «Nest Cocoon»</h3>
+                        <p>Уютное круглое кресло с мягкими подушками создает эффект защищенного личного пространства.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#3B5947"></span><span style="background:#F7F4ED"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Кресло Nest Cocoon')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11. Восток -->
+                <article class="card" data-category="east">
+                    <div class="card-img-wrap" onclick="openModal('images/item10.jpg', 'Арочный рабочий модуль Terracotta Arch')">
+                        <img src="images/item10.jpg" alt="Арочный стол">
+                        <span class="emotion-tag">Эстетика и фокус</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Зонирование • Восточный стиль</span>
+                        <h3>Ниша «Terracotta Arch»</h3>
+                        <p>Встроенный деревянный модуль с мягкой подсветкой арки на фоне глубокого оливкового цвета стен.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8C5A3C"></span><span style="background:#6B7A54"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Ниша Terracotta Arch')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12. Биофилия -->
+                <article class="card" data-category="east">
+                    <div class="card-img-wrap" onclick="openModal('images/item6.jpg', 'Фитодизайн учебной аудитории Bio-Office')">
+                        <img src="images/item6.jpg" alt="Растения в классе">
+                        <span class="emotion-tag">Биофилия • 40 сек</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Дизайн стен • Биофилия</span>
+                        <h3>Комплекс «Bio-Office»</h3>
+                        <p>Интеграция живых растений в рабочую зону: 40 секунд взгляда на зелень восстанавливают внимание.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#4A7C59"></span><span style="background:#8DA38E"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Комплекс Bio-Office')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 13. Биофилия -->
+                <article class="card" data-category="east">
+                    <div class="card-img-wrap" onclick="openModal('images/item10.1.jpg', 'Угловой фито-стеллаж Green Corner')">
+                        <img src="images/item10.1.jpg" alt="Угловой стеллаж">
+                        <span class="emotion-tag">Живая библиотека</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Хранение • Биофилия</span>
+                        <h3>Стеллаж «Green Corner»</h3>
+                        <p>Открытая система хранения для книг и живых ампельных растений, смягчающая углы помещения.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#FFFFFF"></span><span style="background:#4A7C59"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Стеллаж Green Corner')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 14. Эко-Tech -->
+                <article class="card" data-category="tech">
+                    <div class="card-img-wrap" onclick="openModal('images/item9.jpg', 'Подвесной фито-светильник Eco-Lum')">
+                        <img src="images/item9.jpg" alt="Светильник с растениями">
+                        <span class="emotion-tag">Теплый свет 3000 К</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Освещение • Эко-Tech</span>
+                        <h3>Светильник «Eco-Lum»</h3>
+                        <p>Деревянная балка с теплыми лампами накаливания и кашпо для камерного освещения зоны отдыха.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#FFF3C4"></span><span style="background:#8C5A3C"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Светильник Eco-Lum')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 15. Эко-Tech -->
+                <article class="card" data-category="tech">
+                    <div class="card-img-wrap" onclick="openModal('images/item9.1.jpg', 'Линейный био-светильник Circadian Wood')">
+                        <img src="images/item9.1.jpg" alt="Линейный светильник">
+                        <span class="emotion-tag">Биоритмы 4000 К</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Освещение • Эко-Tech</span>
+                        <h3>Свет «Circadian Wood»</h3>
+                        <p>Рассеянный потолочный свет без пульсаций в корпусе из светлого дерева для рабочей зоны.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#E8F1F5"></span><span style="background:#D7B899"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Свет Circadian Wood')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 16. Эко-Tech -->
+                <article class="card" data-category="tech">
+                    <div class="card-img-wrap" onclick="openModal('images/item11.3.jpg', 'Плетеные акустические пуфы Woven Pouf')">
+                        <img src="images/item11.3.jpg" alt="Плетеные пуфы">
+                        <span class="emotion-tag">Мобильная среда</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Мебель • Эко-Tech</span>
+                        <h3>Пуфы «Woven Pouf»</h3>
+                        <p>Легкие пуфы из натурального джута с мягкими сиденьями терракотового и хвойного оттенков.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#C86D51"></span><span style="background:#4A7C59"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Пуфы Woven Pouf')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 17. Эко-Tech -->
+                <article class="card" data-category="tech">
+                    <div class="card-img-wrap" onclick="openModal('images/item11.jpg', 'Акустический джутовый ковер Jute Acoustic')">
+                        <img src="images/item11.jpg" alt="Прямоугольный ковер">
+                        <span class="emotion-tag">Звукопоглощение</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Текстиль • Эко-Tech</span>
+                        <h3>Ковер «Jute Acoustic»</h3>
+                        <p>Плотное натуральное плетение снижает уровень шагов и фонового шума в рекреационной зоне.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#D4A373"></span><span style="background:#E3C5A8"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Ковер Jute Acoustic')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+               
+				                <!-- 18. Эко-Tech -->
+                <article class="card" data-category="tech">
+                    <div class="card-img-wrap" onclick="openModal('images/item11.1.jpg', 'Круглый зонирующий ковер Sun Circle')">
+                        <img src="images/item11.1.jpg" alt="Круглый ковер">
+                        <span class="emotion-tag">Визуальный якорь</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Текстиль • Эко-Tech</span>
+                        <h3>Ковер «Sun Circle»</h3>
+                        <p>Круглый ковер визуально объединяет группу кресел в единый островок без перегородок.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#E3C5A8"></span><span style="background:#8FA8B2"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Ковер Sun Circle')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+			
+								                <!-- 19. Цветовое решение стен (Фронтальная зона) -->
+                <article class="card" data-category="walls">
+                    <div class="swatch-wrap" style="background: linear-gradient(135deg, #8FA8B2 0%, #738F9B 100%);" onclick="openColorModal('#8FA8B2', 'Палитра «Фьорд и Концентрация» (Pantone 5487 C)', 'Приглушенный серо-голубой матовый оттенок для фронтальной стены с интерактивной доской. Снижает зрительное утомление и блики от проектора.')">
+                        <span class="emotion-tag">Зона 1 • Концентрация</span>
+                        <div class="swatch-code">HEX #8FA8B2<br><span>PANTONE 5487 C</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Колористика стен • Фронтальная зона</span>
+                        <h3>Выкрас «Calm Fjord»</h3>
+                        <p>Серо-голубой матовый тон для стены с ТСО: успокаивает нервную систему и не отвлекает от экрана.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8FA8B2"></span><span style="background:#B8D0D8"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Выкрас стен Calm Fjord (#8FA8B2)')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 20. Цветовое решение стен (Центральная зона) -->
+                <article class="card" data-category="walls">
+                    <div class="swatch-wrap" style="background: linear-gradient(135deg, #8DA38E 0%, #6B8E78 100%);" onclick="openColorModal('#8DA38E', 'Палитра «Шалфейный Баланс» (Pantone 5565 C)', 'Мягкий природный зеленый оттенок для основной рабочей зоны. Восстанавливает когнитивный ресурс и стимулирует командное взаимодействие.')">
+                        <span class="emotion-tag">Зона 2 • Командная работа</span>
+                        <div class="swatch-code">HEX #8DA38E<br><span>PANTONE 5565 C</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Колористика стен • Рабочая зона</span>
+                        <h3>Выкрас «Sage Balance»</h3>
+                        <p>Природный шалфейный цвет: снимает ментальную усталость во время длительных групповых проектов.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#8DA38E"></span><span style="background:#4A7C59"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Выкрас стен Sage Balance (#8DA38E)')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 21. Цветовое решение стен (Тихая зона отдыха) -->
+                <article class="card" data-category="walls">
+                    <div class="swatch-wrap" style="background: linear-gradient(135deg, #D4A373 0%, #C86D51 100%);" onclick="openColorModal('#D4A373', 'Палитра «Теплая Терракота» (Pantone 7509 C)', 'Теплый песочно-терракотовый акцент для зоны релаксации. Создает ощущение уюта, защищенности и эмоционального тепла на перемене.')">
+                        <span class="emotion-tag">Зона 3 • Релаксация</span>
+                        <div class="swatch-code">HEX #D4A373<br><span>PANTONE 7509 C</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-label">Колористика стен • Тихая зона</span>
+                        <h3>Выкрас «Warm Terracotta»</h3>
+                        <p>Теплый песочно-глиняный оттенок: формирует уютную камерную атмосферу для эмоциональной разгрузки.</p>
+                        <div class="card-footer">
+                            <div class="palette-dots"><span style="background:#D4A373"></span><span style="background:#C86D51"></span></div>
+                            <button class="add-btn" onclick="toggleSelect(this, 'Выкрас стен Warm Terracotta (#D4A373)')">+ В проект</button>
+                        </div>
+                    </div>
+                </article>
+
+
+            <div id="project-tray" class="project-tray" style="display:none;">
+                <div class="tray-info">
+                    <strong>Выбрано для вашей аудитории:</strong>
+                    <span id="selected-list">пока ничего не выбрано</span>
+                </div>
+                <button class="btn-primary" onclick="clearSelection()">Очистить подборку</button>
+            </div>
+        </div>
+    </section>
+
+	<section id="scheme" class="catalog-section" style="background: #FFFFFF;">
+        <div class="container">
+            <h2 class="section-title">Модель эмоционального зонирования аудитории</h2>
+            <p class="section-subtitle">Комплексная схема расстановки мебели, ТСО, коммуникаций и зон разгрузки (нажмите на схему для увеличения)</p>
+            <div class="hero-preview" style="max-width: 960px; margin: 0 auto;" onclick="openModal('images/scheme.png', 'Схема эмоционального зонирования учебного пространства (88 м²)')">
+                <img src="images/scheme.png" alt="Схема эмоционального зонирования">
+                <span class="zoom-hint">🔍 Нажмите на схему, чтобы рассмотреть условные обозначения в полноэкранном режиме</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="psychology" class="norman-section">
+        <div class="container">
+            <h2 class="section-title">Три уровня восприятия по Дональду Норману</h2>
+            <div class="norman-grid">
+                <div class="norman-card">
+                    <span class="step-num">01</span>
+                    <h3>Висцеральный уровень</h3>
+                    <p>Мгновенная эмоциональная реакция на природную палитру, живые растения и мягкий свет (3000–4000 К).</p>
+                </div>
+                <div class="norman-card">
+                    <span class="step-num">02</span>
+                    <h3>Поведенческий уровень</h3>
+                    <p>Удобство трансформируемой мебели, понятная навигация без пересечения потоков и грамотные ТСО.</p>
+                </div>
+                <div class="norman-card">
+                    <span class="step-num">03</span>
+                    <h3>Рефлексивный уровень</h3>
+                    <p>Формирование чувства безопасности, принадлежности к цифровой образовательной среде и устойчивой учебной мотивации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>EduMood Space</strong> — Индивидуальный проект по эмоциональному дизайну учебных пространств</p>
+            <p>Выполнила: Уханева Ирина Витальевна, гр. ИТц-203 • ФГБОУ ВО «УрГПУ», Екатеринбург, 2026</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="closeModal()">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="Увеличенное изображение">
+        <p id="lightbox-caption"></p>
+    </div>
+   <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.classList.remove('hide');
+                    } else {
+                        card.classList.add('hide');
+                    }
+                });
+            });
+        });
+
+        function openModal(imgSrc, captionText) {
+            const lightbox = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('lightbox-caption').textContent = captionText;
+            lightbox.style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        let selectedItems = [];
+
+        function toggleSelect(btn, itemName) {
+            const tray = document.getElementById('project-tray');
+            const listSpan = document.getElementById('selected-list');
+
+            if (selectedItems.includes(itemName)) {
+                selectedItems = selectedItems.filter(i => i !== itemName);
+                btn.classList.remove('selected');
+                btn.textContent = '+ В проект';
+            } else {
+                selectedItems.push(itemName);
+                btn.classList.add('selected');
+                btn.textContent = '✓ Добавлено';
+            }
+
+            if (selectedItems.length > 0) {
+                tray.style.display = 'flex';
+                listSpan.textContent = selectedItems.join(', ');
+            } else {
+                tray.style.display = 'none';
+            }
+        }
+
+        function clearSelection() {
+            selectedItems = [];
+            document.querySelectorAll('.add-btn').forEach(b => {
+                b.classList.remove('selected');
+                b.textContent = '+ В проект';
+            });
+            document.getElementById('project-tray').style.display = 'none';
+        }
+		
+		        function openModal(imgSrc, captionText) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            img.style.display = 'block';
+            img.src = imgSrc;
+            const colorBox = document.getElementById('lightbox-color');
+            if (colorBox) colorBox.style.display = 'none';
+            document.getElementById('lightbox-caption').textContent = captionText;
+            lightbox.style.display = 'flex';
+        }
+
+        function openColorModal(hexColor, titleText, descText) {
+            const lightbox = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').style.display = 'none';
+            let colorBox = document.getElementById('lightbox-color');
+            if (!colorBox) {
+                colorBox = document.createElement('div');
+                colorBox.id = 'lightbox-color';
+                colorBox.style.cssText = 'width:320px;height:220px;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,0.4);border:4px solid #fff;';
+                lightbox.insertBefore(colorBox, document.getElementById('lightbox-caption'));
+            }
+            colorBox.style.display = 'block';
+            colorBox.style.background = hexColor;
+            document.getElementById('lightbox-caption').textContent = titleText + ' — ' + descText;
+            lightbox.style.display = 'flex';
+        }
+    </script>
+</body>
+</html>
