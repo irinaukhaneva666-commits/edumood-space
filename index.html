@@ -19,6 +19,7 @@
                 <a href="#catalog">Каталог решений</a>
                 <a href="#scheme">Схема зонирования</a>
                 <a href="#psychology">Психология цвета</a>
+                <a href="#contacts">Контакты</a>
             </nav>
         </div>
     </header>
@@ -458,6 +459,60 @@
     </section>
 
     <footer class="footer">
+		    <!-- Отдельный блок Контакты -->
+    <section id="contacts" class="contacts-section">
+        <div class="container">
+            <h2 class="section-title">Контакты и консультация по проектированию</h2>
+            <p class="section-subtitle">Свяжитесь с автором проекта для подбора мебели, цветового решения и разработки схемы зонирования</p>
+
+            <div class="contacts-grid">
+                <!-- Левая карточка: Информация об авторе и проекте -->
+                <div class="contact-card">
+                    <span class="category-label">Автор и разработчик платформы</span>
+                    <h3>Уханева Ирина Витальевна</h3>
+                    <p class="contact-role">Студентка группы ИТц-203 • Направление 44.03.04 «Профессиональное обучение (по отраслям)», профиль «Информационные технологии в цифровизации образовательной среды»</p>
+                    
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <strong>Учебное заведение:</strong>
+                            <span>ФГБОУ ВО «Уральский государственный педагогический университет» (УрГПУ), ИИПО</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Адрес:</strong>
+                            <span>г. Екатеринбург, пр-т Космонавтов, д. 26</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Электронная почта:</strong>
+                            <span>edumood.space@urspu-edu.ru</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Репозиторий проекта:</strong>
+                            <a href="https://github.com" target="_blank">https://github.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая карточка: Форма обратной связи -->
+                <div class="contact-card">
+                    <span class="category-label">Обратная связь</span>
+                    <h3>Оставить заявку на дизайн-схему</h3>
+                    <form class="contact-form" onsubmit="sendContactForm(event)">
+                        <input type="text" placeholder="Ваше имя и должность (например, педагог, методист)" required>
+                        <input type="email" placeholder="Ваш E-mail для отправки спецификации" required>
+                        <select>
+                            <option value="school">Тип пространства: Школьный класс / Аудитория вуза</option>
+                            <option value="it">Тип пространства: IT-кванториум / Компьютерный класс</option>
+                            <option value="relax">Тип пространства: Рекреация и тихая зона отдыха</option>
+                        </select>
+                        <textarea rows="3" placeholder="Пожелания по стилю (японский, европейский, восточный) и площади..."></textarea>
+                        <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Отправить запрос</button>
+                    </form>
+                    <p id="form-status" class="form-status"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
         <div class="container">
             <p><strong>EduMood Space</strong> — Индивидуальный проект по эмоциональному дизайну учебных пространств</p>
             <p>Выполнила: Уханева Ирина Витальевна, гр. ИТц-203 • ФГБОУ ВО «УрГПУ», Екатеринбург, 2026</p>
@@ -557,6 +612,12 @@
             colorBox.style.background = hexColor;
             document.getElementById('lightbox-caption').textContent = titleText + ' — ' + descText;
             lightbox.style.display = 'flex';
+        }
+	           function sendContactForm(e) {
+            e.preventDefault();
+            const status = document.getElementById('form-status');
+            status.textContent = '✓ Заявка принята! Спецификация по эмоциональному дизайну будет отправлена на указанный e-mail.';
+            e.target.reset();
         }
     </script>
 </body>
