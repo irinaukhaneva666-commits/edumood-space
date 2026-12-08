@@ -508,3 +508,14 @@ color: #4A7C59;
 grid-template-columns: 1fr;
 }
 }
+/* Исправление цвета текста в блоке Контакты */
+.contacts-section .section-title,
+.contacts-section h3,
+.contacts-section strong,
+.contacts-section span {
+    color: #2E3A34 !important;
+}
+
+.contacts-section .contact-card {
+    text-align: left !important;
+}
