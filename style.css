@@ -437,3 +437,74 @@ body {
     font-weight: 600;
     color: #5A6960;
 }
+
+/* Блок Контакты */
+.contacts-section {
+padding: 64px 0;
+background: #FFFFFF;
+}
+.contacts-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 32px;
+margin-top: 32px;
+}
+.contact-card {
+background: #F7F4ED;
+padding: 32px;
+border-radius: 20px;
+border: 1px solid rgba(46, 58, 52, 0.08);
+}
+.contact-card h3 {
+font-size: 22px;
+margin: 8px 0 12px;
+}
+.contact-role {
+font-size: 14px;
+color: #5A6960;
+margin-bottom: 20px;
+}
+.contact-list {
+display: flex;
+flex-direction: column;
+gap: 12px;
+font-size: 14px;
+}
+.contact-item {
+display: flex;
+flex-direction: column;
+}
+.contact-item a {
+color: #4A7C59;
+text-decoration: none;
+font-weight: 600;
+}
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+margin-top: 16px;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+width: 100%;
+padding: 12px 14px;
+border-radius: 10px;
+border: 1px solid #D5DDD7;
+background: #FFFFFF;
+font-family: inherit;
+font-size: 14px;
+color: #2E3A34;
+}
+.form-status {
+margin-top: 12px;
+font-size: 14px;
+font-weight: 600;
+color: #4A7C59;
+}
+@media (max-width: 900px) {
+.contacts-grid {
+grid-template-columns: 1fr;
+}
+}
